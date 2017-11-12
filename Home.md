@@ -4,9 +4,4 @@ Welcome to the Microservices wiki!
 
 Dangling images
 
-*1*
-1*
-+1
-+1+
--1
--1-
+[[my internal link|internal-ref]]
