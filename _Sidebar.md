@@ -1,1 +1,1 @@
-[[Dungling images]]
+[[Dangling images|Dungling images]]
